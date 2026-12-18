@@ -1,5 +1,4 @@
-//%attributes = {}
-// Combo Box: the prompt selection changed; update the current prompt entity
+// Popup menu: the prompt selection changed; update the current prompt entity
 // and its query vector.
 
 If (FORM Event.code=On Data Change)

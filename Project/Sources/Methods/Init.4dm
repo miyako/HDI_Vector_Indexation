@@ -14,6 +14,6 @@ For each ($prompt; $prompts)
 End for each 
 
 Form.prompts:=$prompts
-Form.questions:={values: $labels; currentValue: $labels[0]}
+Form.questions:={values: $labels; index: 0}
 Form.currentQuestion:=$prompts[0]
 Form.currentVector:=($isJa ? $prompts[0].VectorJA : $prompts[0].VectorEN)

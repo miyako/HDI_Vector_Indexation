@@ -90,19 +90,6 @@
 					"width": 220,
 					"height": 20
 				},
-				"Combo Box": {
-					"type": "combo",
-					"top": 128,
-					"left": 40,
-					"width": 560,
-					"height": 24,
-					"dataSource": "Form:C1466.questions",
-					"dataSourceTypeHint": "object",
-					"events": [
-						"onDataChange"
-					],
-					"method": "ObjectMethods/Combo Box.4dm"
-				},
 				"Button": {
 					"type": "button",
 					"text": ":xliff:HDI2_ButtonIndexed",
@@ -194,7 +181,10 @@
 							},
 							"name": "ColumnId_Form:C1466.indexedResult",
 							"width": 60,
-							"dataSource": "This:C1470.ID"
+							"dataSource": "This:C1470.ID",
+							"footer": {
+								"name": "Footer1"
+							}
 						},
 						{
 							"header": {
@@ -203,7 +193,10 @@
 							},
 							"name": "HeaderTextCol_Form:C1466.indexedResult",
 							"width": 476,
-							"dataSource": "This:C1470.Text"
+							"dataSource": "This:C1470.Text",
+							"footer": {
+								"name": "Footer2"
+							}
 						}
 					]
 				},
@@ -226,7 +219,10 @@
 							},
 							"name": "ColumnId_Form:C1466.nonIndexedResult",
 							"width": 60,
-							"dataSource": "This:C1470.ID"
+							"dataSource": "This:C1470.ID",
+							"footer": {
+								"name": "Footer3"
+							}
 						},
 						{
 							"header": {
@@ -235,14 +231,29 @@
 							},
 							"name": "HeaderTextCol_Form:C1466.nonIndexedResult",
 							"width": 476,
-							"dataSource": "This:C1470.Text"
+							"dataSource": "This:C1470.Text",
+							"footer": {
+								"name": "Footer4"
+							}
 						}
 					]
+				},
+				"Popup Dropdown List": {
+					"type": "dropdown",
+					"left": 40,
+					"top": 128,
+					"width": 560,
+					"height": 24,
+					"events": [
+						"onDataChange"
+					],
+					"dataSource": "Form:C1466.questions",
+					"method": "ObjectMethods/Popup Dropdown List.4dm"
 				}
 			}
 		}
 	],
-	"geometryStamp": 601,
+	"geometryStamp": 611,
 	"editor": {
 		"activeView": "View 1",
 		"defaultView": "View 1",
